@@ -12,7 +12,7 @@ Jimmy - Lead
 
 Jeff
 
-**Engineering **
+**Engineering**
 
 Jeff - Lead
 
@@ -24,13 +24,13 @@ Isaac
 
 Albert
 
-**Support **
+**Support**
 
 Jimmy
 
 Thomas
 
-**Project/Product Manager **
+**Project/Product Manager**
 
 Albert
 
