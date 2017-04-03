@@ -1,8 +1,12 @@
 # Roles
+
 **Marketing**
+
 Isaac
+
 Albert
-**Design **
+
+**Design**
 Jimmy - Lead
 Jeff
 **Engineering **
