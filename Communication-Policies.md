@@ -35,7 +35,7 @@ Thomas
 Albert
 
 # @channel
-Only use this when it relates to everyone in the group
+Only use this when it relates to everyone in the group, and is **very** important.
 
 # Response Time
 Someone must respond to Slack messages within 12 hours. You do not need to know the answer to reply. Everyone **must** react to a message to show that you have seen it, or reply with text. 
