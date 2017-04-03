@@ -36,3 +36,6 @@ Albert
 
 # @channel
 Only use this when it relates to everyone in the group
+
+# Response Time
+Someone must respond to Slack messages within 12 hours. You do not need to know the answer to reply. 
