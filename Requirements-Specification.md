@@ -73,7 +73,7 @@
 - As chore cards are assigned, the list of available chores is updated for all users of that group
 - Each chore card can be marked as complete (same completion requirements from the weekly calendar apply)
 
-**User Settings **
+**User Settings**
 - User should be able to change their own color to represent themselves in their group
 - User should be able to change their nickname to another valid nickname
 - User should be able to change their email to another valid email address
