@@ -62,7 +62,7 @@
 - As chore cards are assigned, the list of available chore cards is updated for all users of that group
 - Users can choose which day they want to assign a chore card
 - User has a progress bar that displays the user's current weekly chore points, counted in integers 
-- Adding a chore card to the week will update the user’s potential weekly chore points
+- Adding a chore card to the week will update the user’s potential weekly chore points shown in the progress bar
 - User can view their progress towards their personal weekly chore point goal
 - Each chore can be marked as complete
    - A chore card cannot be marked as completed if it is set to a future day of the week
@@ -72,7 +72,7 @@
 - All unassigned chore cards within a group are visible to users of that group
 - Users can assign chore cards to only themselves for only the current month
 - As chore cards are assigned, the list of available chores is updated for all users of that group
-- Each chore card can be marked as complete (same completion requirements from the weekly calendar apply)
+- Each chore card can be marked as complete 
 
 **User Settings**
 - User should be able to change their own color to represent themselves in their group
