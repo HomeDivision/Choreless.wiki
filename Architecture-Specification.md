@@ -40,6 +40,7 @@ Representation of a chore, used in the weekly/monthly view, people assign chores
 | Completion status      | string        | Yes           | This should only be "completed," "incomplete," or "overdue" |
 
 # View
+Elements are based off of material-ui/materialize components: [http://www.material-ui.com/](http://www.material-ui.com/) & [http://materializecss.com/ ](http://materializecss.com/ )
 ## Navigation
 This navigation bar on the left-hand side of the page will be the main navigational UI element that users will use to move between pages on the website. When logged in, the navigation bar will have links to the weekly and monthly calendars, a user’s group page, the user’s own profile and settings page, and a logout button. When not logged in, the navigation bar will have a link to sign-up for an account.
 
