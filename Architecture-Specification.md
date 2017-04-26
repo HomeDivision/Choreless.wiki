@@ -37,7 +37,7 @@ Representation of a chore, used in the weekly/monthly view, people assign chores
 | Chore                  | Chore object  | Yes           |               |
 | Due date               | string        | No            |               |
 | Assigned member        | Member object | Yes           |               |
-| Completion status      | string        | Yes           | This should only be "completed," "incomplete," or "overdue" |
+| Completion status      | string        | Yes           | This should only be "completed," "incomplete," or "overdue." |
 
 # View
 Elements are based off of material-ui/materialize components: [http://www.material-ui.com/](http://www.material-ui.com/) & [http://materializecss.com/ ](http://materializecss.com/ )
