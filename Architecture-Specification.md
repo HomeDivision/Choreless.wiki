@@ -15,7 +15,7 @@ Representation of a single chore that stores the chore information to be used wh
 
 | Input                  | Type          | Required?     | Notes         |
 | ---------------------- |:-------------:|:-------------:|:-------------:|
-| Name                   | string        | Yes           |               |
+| Name                   | string        | Yes           | Must be unique in respects to other chores in the group |
 | Monthly                | boolean       | Yes           |               |
 | Size                   | int           | Yes           | Determines how many points a chore is worth. Possible values: 1, 2, or 3. This is only required for **weekly** chores |
 | Description            | string        | No           |                |
