@@ -1,12 +1,44 @@
 # Model
 ## Member
 Representation of a user on the system that stores all of the user data used in logging in, group memberships, assigning of chores, and user settings.
+
+| Input                  | Type          | Required?     | Notes         |
+| ---------------------- |:-------------:|:-------------:|:-------------:|
+| Email address          | string        | Yes           |               |
+| Password               | string        | Yes           |               |
+| Display name           | string        | Yes           | Defaults to name on email address |
+| Color choice           | string        | Yes           | Defaults to random HEX color from a palette of 8 colors (TBD) |
+| Weekly chore point goal| int           | No            |               |
 ## Chore
 Representation of a single chore that stores the chore information to be used when creating a new chore card.
+
+| Input                  | Type          | Required?     | Notes         |
+| ---------------------- |:-------------:|:-------------:|:-------------:|
+| Name                   | string        | Yes           |               |
+| Monthly                | boolean       | Yes           |               |
+| Size                   | int           | Yes           | Determines how many points a chore is worth. Possible values: 1, 2, or 3. This is only required for **weekly** chores |
+| Description            | string        | No           |                |
 ## Group
 Representation of a group, that contains all of the a group’s membership and chores. 
+
+| Input                  | Type          | Required?     | Notes         |
+| ---------------------- |:-------------:|:-------------:|:-------------:|
+| Name            | string                   | Yes       |               |
+| GroupID         | string                   | Yes       | System creates a random alphanumeric string of six characters. Users can choose to change to another randomized alphanumeric string in the group settings.|
+| Membership list | array (of Member objects)| Yes       |               |
+| Color list      | array (of Chore objects) | Yes       |               |
+| Calendar        | array (of Chore cards)   | Yes       |               |
+| Repeat Weekly Chore Assignments| boolean | Yes | This option will repeat the previous week's chores and assign them to the same people who did them last week, on the same days. True means that it will repeat, false will mean that the chores will reset each week and the group members must reassign themselves chores|
 ## Chore Card
 Representation of a chore, used in the weekly/monthly view, people assign chores to themselves by dragging and dropping chore cards to their row in the calendar view 
+
+| Input                  | Type          | Required?     | Notes         |
+| ---------------------- |:-------------:|:-------------:|:-------------:|
+| Chore                  | Chore object  | Yes           |               |
+| Due date               | string        | No            |               |
+| Assigned member        | Member object | Yes           |               |
+| Completion status      | string        | Yes           | This should only be "completed," "incomplete," or "overdue" |
+
 # View
 ## Navigation
 This navigation bar on the left-hand side of the page will be the main navigational UI element that users will use to move between pages on the website. When logged in, the navigation bar will have links to the weekly and monthly calendars, a user’s group page, the user’s own profile and settings page, and a logout button. When not logged in, the navigation bar will have a link to sign-up for an account.
