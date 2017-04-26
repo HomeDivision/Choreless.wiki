@@ -5,7 +5,7 @@ Representation of a user on the system that stores all of the user data used in 
 | Input                  | Type          | Required?     | Notes         |
 | ---------------------- |:-------------:|:-------------:|:-------------:|
 | Email address          | string        | Yes           |               |
-| Password               | string        | Yes           |               |
+| Password               | string        | Yes           | Must be between 6 and 20 alphanumeric characters |
 | Display name           | string        | Yes           | Defaults to name on email address |
 | Color choice           | string        | Yes           | Defaults to random HEX color from a palette of 8 colors (TBD) |
 | Weekly chore point goal| int           | No            |               |
