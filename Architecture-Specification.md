@@ -10,21 +10,85 @@ Representation of a chore, used in the weekly/monthly view, people assign chores
 # View
 ## Navigation
 This navigation bar on the left-hand side of the page will be the main navigational UI element that users will use to move between pages on the website. When logged in, the navigation bar will have links to the weekly and monthly calendars, a user’s group page, the user’s own profile and settings page, and a logout button. When not logged in, the navigation bar will have a link to sign-up for an account.
+
+* State
+  - User authentication listener
+* Elements
+  - Dropdown menu
+  - Toolbar
+  - Sign out button
 ## Login Page
 The page where users can sign into an existing account, or to create a new account. It will consist of text boxes for account info input, a button to login, and a link to register for a new account.
+
+* State
+  - User authentication status 
+* Elements
+  - Error text
+  - Text field
+  - Sign in button
+  - Sign up button
 ## Join/Create Group Page
 After logging in, if the user is not part of a group, they can join a group with a group ID (or randomly generated string), or create a new group.
+
+* State
+  - User authentication
+  - GroupID
+* Elements
+  - Create group button
+  - Join group button
+  - RoomID text
 ## Weekly Calendar Page
 This is the first page that the user will be directed to if they are logged in and a part of a group. It will display the view of the current week with all assigned chores that have the weekly type (as opposed to monthly type). Users self-assign themselves chores on this page. Chores can be marked as completed, which increases their weekly chore points.  Once assigned, the chores repeat themselves every week on the same day, with the same person, unless otherwise reassigned. 
+
+* State
+  - Calendar chores
+* Elements
+  - Calendar
+  - Chore card
+  - Completion button
+  - Confirmation dialog
+  - Edit chore button
+  - Weekly chore goal progress bar 
 ## Monthly Calendar Page
 On this page, users will see a monthly view of chores. It acts in an identical manner to the weekly calendar page except this page only will show chores that have been set to the monthly type. The only other difference between this and the weekly calendar page is that it does not display the chore goals progress for the user (since the chore goals are only for weekly chore goals).
+
+* State
+  - Monthly chore
+* Elements
+  - Calendar
+  - Chore card
+  - Completion button
+  - Confirmation dialog
+  - Edit chore button
 ## Group Settings Page
 This page accesses the settings for a group and allow them to change . This page will incorporate a secondary navigation bar that appears next to the primary bar and will have links for users to access the group settings, and group chores list. When clicking on the main navigation link for the group page, it will first direct user to the chore list view. From this view, any group member can add, remove, or edit their group’s chores. On the group settings view, any group member can change the group settings (such as the weekly point goal, add/remove members, generate new group ID, etc.).
+
+* State
+  - Group settings (unique by groupID)
+* Elements
+  - Dropdown
+  - Text field
+  - User
+  - Pop-up
 ## User Settings Page
 This page will allow the user data to change certain information about the user. The user can choose their color from a set of 8 colors that we will determine later. There will be text fields where the user can change their display name. The user can also change their password from this page. 
 
+* State
+  - User settings (unique by userID)
+* Elements
+  - Dropdown
+  - Text field
+  - Pop-up
+  - User
 # Controller
 Each component will handle it’s own pulling and pushing of data from Firebase. There are two global instances in which data is acquired from Firebase to be used across multiple components. A default user authentication check from Firebase will occur in App.js, and from there, that information will be passed to each child route. The room/group data will be pulled once upon entering the room component (by default, weekly calendar view), which will be a check from App.js and then passed down to the relevant room components. 
 ## Firebase Calls
 ### Check User Auth Listener
+| Input         | Output        |
+| ------------- |:-------------:|
+|    N/A        | **True**: User data object, **False**: null |
+
 ### Get Group 
+| Input         | Output        |
+| ------------- |:-------------:|
+|    GroupID (String)        | Group object containing data on current members, setting, and chores |
