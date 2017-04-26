@@ -6,6 +6,7 @@ Representation of a user on the system that stores all of the user data used in 
 | ---------------------- |:-------------:|:-------------:|:-------------:|
 | Email address          | string        | Yes           |               |
 | Password               | string        | Yes           | Must be between 6 and 20 alphanumeric characters |
+| Repeat password        | string        | Yes           | Must match other password field in order to create a new member account |
 | Display name           | string        | Yes           | Defaults to name on email address |
 | Color choice           | string        | Yes           | Defaults to random HEX color from a palette of 8 colors (TBD) |
 | Weekly chore point goal| int           | No            |               |
