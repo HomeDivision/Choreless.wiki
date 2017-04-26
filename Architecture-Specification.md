@@ -23,8 +23,8 @@ Representation of a group, that contains all of the a group’s membership and c
 
 | Input                  | Type          | Required?     | Notes         |
 | ---------------------- |:-------------:|:-------------:|:-------------:|
-| Name            | string                   | Yes       | Does not have to be unique with respects to other group nameas or groupID.      |
-| GroupID         | string                   | Yes       | System creates a random alphanumeric string of six characters. Users can choose to change to another randomized alphanumeric string in the group settings.|
+| Name            | string                   | Yes       | Does not have to be unique with respects to other group names or groupID.      |
+| GroupID         | string                   | Yes       | System creates a random alphanumeric string of six characters. Users can choose to change to another randomized alphanumeric string in the group settings. Must always be unique for every group.|
 | Membership list | array (of Member objects)| Yes       |               |
 | Color list      | array (of Chore objects) | Yes       |               |
 | Calendar        | array (of Chore cards)   | Yes       |               |
