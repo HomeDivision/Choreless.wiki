@@ -4,7 +4,7 @@ Representation of a user on the system that stores all of the user data used in 
 
 | Input                  | Type          | Required?     | Notes         |
 | ---------------------- |:-------------:|:-------------:|:-------------:|
-| Email address          | string        | Yes           |               |
+| Email address          | string        | Yes           | More than one user cannot have the same email address     |
 | Password               | string        | Yes           | Must be between 6 and 20 alphanumeric characters |
 | Repeat password        | string        | Yes           | Must match other password field in order to create a new member account |
 | Display name           | string        | Yes           | Defaults to name on email address |
