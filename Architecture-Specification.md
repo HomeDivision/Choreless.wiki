@@ -126,6 +126,11 @@ This page will allow the user data to change certain information about the user.
  
 # Controller
 Each component will handle it’s own pulling and pushing of data from Firebase. There are two global instances in which data is acquired from Firebase to be used across multiple components. A default user authentication check from Firebase will occur in App.js (or Navigation). If user is authed, pull that data using Get User(). and from there, that information will be passed to each child route. The room/group data will be pulled once upon entering the room component (by default, weekly calendar view), which will be a check from App.js and then passed down to the relevant room components. 
+
+  - This component will contain redundant calls/functions that will be used across multiple components, as well as global functions. 
+  - This exposes the Firebase API, allowing us to call data from Firebase.
+  - Navigation, User Settings, Group Settings will utilize these calls.
+
 ## Firebase Calls
 ### Check User Auth Listener
 | Input         | Output        |
