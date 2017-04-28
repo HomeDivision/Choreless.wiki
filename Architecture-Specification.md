@@ -27,7 +27,7 @@ Representation of a group, that contains all of the a group’s membership and c
 | Name            | string                   | Yes       | Does not have to be unique with respects to other group names or groupID.      |
 | GroupID         | string                   | Yes       | System creates a random alphanumeric string of six characters. Users can choose to change to another randomized alphanumeric string in the group settings. Must always be unique for every group.|
 | Membership list | array (of Member objects)| Yes       |               |
-| Color list      | array (of Chore objects) | Yes       |               |
+| Chore list      | array (of Chore objects) | Yes       |               |
 | Calendar        | array (of Chore cards)   | Yes       |               |
 | Repeat Weekly Chore Assignments| boolean | Yes | This option will repeat the previous week's chores and assign them to the same people who did them last week, on the same days. True means that it will repeat, false will mean that the chores will reset each week and the group members must reassign themselves chores|
 ## Chore Card
