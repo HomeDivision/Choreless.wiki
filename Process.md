@@ -1,9 +1,9 @@
-**How will you communicate with teammates you depend on? Describe specific tools or settings.**
+**How will you communicate with teammates you depend on?**
   - Slack will be the primary communication tool to discuss technical details and to coordinate meeting times. This is a useful tool for us in this scenario because Slack performs well for group text-based talk as well as the notifications are good for notifying individuals or the team about issues. 
   - Google Hangouts will be the primary point of contact for all remote meetings. Google Hangouts is an effective tool as it is easy to access, allows video and voice communication, and also supports screen sharing. 
   - Facebook Messenger will be the final point of contact for informal online communication such as if a team member is running slightly late to a meeting or discussing homework that has just been graded. This is because we do not want to clutter the Slack channel with unnecessary messages that are not relevant to the overall project. 
 
-**What coordination and planning practices will you follow? Identify daily scrums, sprint planning meetings, ad hoc meetings, or other ways of coordinating work.**
+**What coordination and planning practices will you follow?**
   - Our team will perform weekly online or in-person meetings to discuss everything related to this class. At the start of each meeting Albert will give team members the opportunity to discuss roadblocks, project frustrations, or any other concerns. By providing this opportunity at the start of each meeting, it allows team members to have an opportunity to be honest about their thoughts on the project.
   - We will meet weekly every Thursday at 5pm. This meeting will be evaluated each week to ensure that the timing works for all members. In addition, we will have time to meet twice a week during each of the class periods on Monday and Wednesday. This allows us to always have a designated time to meet, but also gives us the flexibility to meet since we are a team of 5 students with various activities and workloads each week. By allowing the meeting times to be flexible, we can ensure that all team members have been able to make progress on the project and have topics to discuss for the meeting. 
 
