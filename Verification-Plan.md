@@ -311,14 +311,11 @@ Manual Unit Test
 UI/UX Test
   - Confirm list of unassigned chore cards includes all available unassigned chores on the right side of the calendar, and are marked as incomplete. 
 
-Integration Test
-  - Confirm unassigned chore cards also visible in monthly view
-
 **Requirement:** Users can only assign chore cards to themselves.
 
 Integration Test
   - Move a chore card to another group’s member row for any day of the week
-    - Firebase should update your group memebers' chores accordingly
+    - You should be unable to assign chores to other people
   - Move a chore card to your own row for any day of the week 
     - Firebase should update your users' chores accordingly
 
@@ -331,7 +328,7 @@ Integration Test
   - Firebase card statuses should update to become assigned
 
 UI/UX Test
-  - Cards should disappear from the chore card list
+  - Cards should disappear from the chore card list on the right
 
 **Requirement:** Users can choose which day they want to assign a chore card.
 
@@ -367,7 +364,7 @@ Integration Test
 
 UI/UX Test
   - Confirm field for complete is checked for the completed chore
-  - Marking a chore card as increase will increase the primary color of the weekly;y progress bar 
+  - Marking a chore card as increase will increase the primary color of the weekly progress bar 
 
 **Requirement:** User can view their progress towards their personal weekly chore point goal
 
