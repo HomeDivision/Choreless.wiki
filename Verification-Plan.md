@@ -364,7 +364,6 @@ Integration Test
   - Cannot mark a chore card on a future day of the week as complete
   - Able to mark a chore card on the current day of the week as complete
   - Able to mark a chore card on a previous day of the week as complete 
-  - Confirm the same change is reflected in weekly calendar
 
 UI/UX Test
   - Confirm field for complete is checked for the completed chore
