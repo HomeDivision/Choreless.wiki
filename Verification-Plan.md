@@ -23,3 +23,11 @@ Requirements marked with this test will be tested to ensure that they meet all o
 
 **UI/UX Test:**
 Requirements marked with this test will ensure that things such as visual looks and aesthetics match with the design requirements.
+
+# Testing Steps
+The following tables include the basic test steps for each feature or page for our application
+
+## Landing Page
+| Requirement | Tests Required                                                                      |
+|:-------------|:-----------------------------------------------------------------------------------|
+|Explains what this web application does and key features of the application and includes a summary of the problem statement and mission statement | UI/UX Test  <ul><li>Confirm that a description of Choreless exists on the page</li> <li>Confirm that the description covers both the mission statement and problem statement</li><li>Confirm that it meets style guidelines</li>|
