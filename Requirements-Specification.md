@@ -1,3 +1,5 @@
+# MVP Requirements
+
 **Landing Page**
 - Explains what this application does and key features of the application.
    - Includes a summary of the problem statement and mission statement
@@ -46,36 +48,47 @@
 - Each chore name must be unique and must contain only alphanumeric characters or spaces
 - All users are able to create a new chore and add it to the group
 - All users are able to remove existing chores within their group
-- All users can modify existing chore properties (name, description, frequency, and chore type)
-- The platform will provide a set of commonly done chores that the group members can quickly add to their group chore        list(ex: clean dishes, sweep floors)
+- All users can modify existing chore properties (name, description, frequency)
 
 **Add a Chore Card**
 - All users can add a chore card or edit existing chore cards
-- Each chore card contains: due date, date assigned, assigned chore, member assigned, completion status, type of chore (weekly or monthly)
-   - To create a chore card, a user needs to input an assigned chore (taken from the group’s chore list) and the type of chore (weekly or monthly)
+- Each chore card contains: due date, date assigned, assigned chore, member assigned, completion status
+   - To create a chore card, a user needs to input an assigned chore (taken from the group’s chore list)
    - The due date, date assigned, member assigned, and completion status fields will be updated when the chore card is assigned on the weekly calendar 
-   - A monthly chore is not worth any points, and plays no role in the weekly chore goal
 
 **Weekly Calendar**
 - All unassigned chore cards within a group are visible to users of that group.
 - Users can only assign chore cards to themselves
 - As chore cards are assigned, the list of available chore cards is updated for all users of that group
 - Users can choose which day they want to assign a chore card
+- Each chore can be marked as complete through a pop-up menu once clicked on 
+   - A chore card cannot be marked as completed if it is set to a future day of the week
+
+**User Settings**
+- User should be able to change their nickname to another valid nickname
+- User should be able to change their email to another valid email address
+- User should be able to change their password to another valid password
+
+# "Nice to have" Requirements
+
+**Add Chores Feature**
+- The platform will provide a set of commonly done chores that the group members can quickly add to their group chore        list(ex: clean dishes, sweep floors)
+
+**Add a Chore Card**
+- Users can assign a chore type field which determines if it is a monthly or weekly chore
+- A monthly chore is not worth any points, and plays no role in the weekly chore goal
+
+**Weekly Calendar**
 - User has a progress bar that displays the user's current weekly chore points, counted in integers 
 - Adding a chore card to the week will update the user’s potential weekly chore points shown in the progress bar
 - User can view their progress towards their personal weekly chore point goal
-- Each chore can be marked as complete through a pop-up menu once clicked on 
-   - A chore card cannot be marked as completed if it is set to a future day of the week
-   - A completed chore increases the user’s weekly chore points 
+- A completed chore increases the user’s weekly chore points 
 
 **Monthly Dashboard**
 - All unassigned chore cards within a group are visible to users of that group
 - Users can assign chore cards to only themselves for only the current month
 - As chore cards are assigned, the list of available chores is updated for all users of that group
-- Each chore card can be marked as complete through a pop-up menu once clicked on 
+- Each chore card can be marked as complete through a pop-up menu once clicked on
 
 **User Settings**
 - User should be able to change their own color to represent themselves in their group
-- User should be able to change their nickname to another valid nickname
-- User should be able to change their email to another valid email address
-- User should be able to change their password to another valid password
