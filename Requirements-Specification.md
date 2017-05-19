@@ -37,10 +37,6 @@
 - If Group ID does not match any existing Group ID, user is prompted to try again
 
 **Edit Group and Group Members Feature**
-- All users can edit each other’s chore goals
-- All users can set the same chore goal for all group members at once
-   - Group-wide chore goals will overwrite all individual user goals
-- All users have the option to generate a new Group ID which will replace the old Group ID
 - All users should be able to remove users
 - All users should be able to invite new members to the group
 
@@ -92,3 +88,9 @@
 
 **User Settings**
 - User should be able to change their own color to represent themselves in their group
+
+**Edit Group and Group Members Feature**
+- All users can edit each other’s chore goals
+- All users can set the same chore goal for all group members at once
+   - Group-wide chore goals will overwrite all individual user goals
+- All users have the option to generate a new Group ID which will replace the old Group ID
