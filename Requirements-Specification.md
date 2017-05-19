@@ -1,11 +1,5 @@
 # MVP Requirements
 
-**Landing Page**
-- Explains what this application does and key features of the application.
-   - Includes a summary of the problem statement and mission statement
-- Button that links to registration page for new users
-- Text hyperlink to login page for existing users
-
 **Login Feature**
 - User is able to log into the service using an email and password that matches the login credentials of an existing account
 - User is able to reset their password through an online system using the email address associated with their account
@@ -66,6 +60,12 @@
 - User should be able to change their password to another valid password
 
 # "Nice to have" Requirements
+
+**Landing Page**
+- Explains what this application does and key features of the application.
+   - Includes a summary of the problem statement and mission statement
+- Button that links to registration page for new users
+- Text hyperlink to login page for existing users
 
 **Add Chores Feature**
 - The platform will provide a set of commonly done chores that the group members can quickly add to their group chore        list(ex: clean dishes, sweep floors)
