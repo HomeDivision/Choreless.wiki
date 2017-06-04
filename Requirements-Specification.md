@@ -34,8 +34,8 @@
 - All users should be able to remove users
 - All users should be able to invite new members to the group
 
-**Add Chores Feature (Partial Completion)**
-- Each chore name must be unique **(Incomplete)**
+**Add Chores Feature (Completion)**
+- Each chore name must be unique
 - Each chore name must contain only alphanumeric characters or spaces
 - All users are able to create a new chore and add it to the group
 - All users are able to remove existing chores within their group
