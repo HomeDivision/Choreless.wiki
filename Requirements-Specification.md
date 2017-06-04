@@ -4,7 +4,7 @@
 - User is able to log into the service using an email and password that matches the login credentials of an existing account
 - User is able to reset their password through an online system using the email address associated with their account
 
-**Registration Feature(Partial Completion)**
+**Registration Feature(Complete)**
 - User is able to register for a new account with the service which requires an email address, nickname, and password
    - The email address must be a valid email address format
    - The email address that the user inputs must not already be associated with another account
@@ -12,7 +12,7 @@
    - The password must be between 6 and 20 alphanumeric characters
    - The password must match the retype password field to successfully create an account
 - Button to complete registration process that validates and verifies the information before submission
-- User is presented with the option to create a group or join an existing group using a Group ID **(Incomplete, redirect not working after signup. Works for sign-in.)**
+- User is presented with the option to create a group or join an existing group using a Group ID
 
 **Create a Group Feature (Complete)**
 - User is able to create a new group
