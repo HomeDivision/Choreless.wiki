@@ -87,7 +87,7 @@
 - As chore cards are assigned, the list of available chores is updated for all users of that group
 - Each chore card can be marked as complete through a pop-up menu once clicked on
 
-**User Settings**
+**User Settings (Complete)**
 - User should be able to change their own color to represent themselves in their group
 
 **Edit Group and Group Members Feature**
