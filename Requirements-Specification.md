@@ -12,7 +12,7 @@
    - The password must be between 6 and 20 alphanumeric characters
    - The password must match the retype password field to successfully create an account
 - Button to complete registration process that validates and verifies the information before submission
-- User is presented with the option to create a group or join an existing group using a Group ID **(Incomplete)**
+- User is presented with the option to create a group or join an existing group using a Group ID **(Incomplete, redirect not working after signup. Works for sign-in.)**
 
 **Create a Group Feature (Complete)**
 - User is able to create a new group
