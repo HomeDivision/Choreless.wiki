@@ -12,7 +12,7 @@
    - The password must be between 6 and 20 alphanumeric characters
    - The password must match the retype password field to successfully create an account
 - Button to complete registration process that validates and verifies the information before submission
-- User is presented with the option to create a group or join an existing group using a Group ID (Incomplete)
+- User is presented with the option to create a group or join an existing group using a Group ID **(Incomplete)**
 
 **Create a Group Feature (Complete)**
 - User is able to create a new group
@@ -35,7 +35,7 @@
 - All users should be able to invite new members to the group
 
 **Add Chores Feature (Partial Completion)**
-- Each chore name must be unique (Incomplete)
+- Each chore name must be unique **(Incomplete)**
 - Each chore name must contain only alphanumeric characters or spaces
 - All users are able to create a new chore and add it to the group
 - All users are able to remove existing chores within their group
